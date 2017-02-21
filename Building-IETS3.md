@@ -50,10 +50,10 @@ You can do so by running:
 
 ```
 # On macOS/Linux
-./gradlew pusblishToLocalMaven
+./gradlew publishToLocalMaven
  
 # On Windows
-gradlew.bat pusblishToLocalMaven
+gradlew.bat publishToLocalMaven
 ```
 
 This will build IETS3 and push it.
