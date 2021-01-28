@@ -27,7 +27,7 @@ After you have done your changes in mbeddr you need to run:
 gradlew.bat publishMbeddrPlatformToLocal
 ```
 
-This will build the mbeddr platform and push that version to you local maven cache as a snapshot.
+This will build the mbeddr platform and push that version to your local maven cache as a snapshot.
 
 After this is complete you can run a build in IETS3 that forces local dependency resolving:
 
