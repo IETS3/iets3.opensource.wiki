@@ -5,7 +5,7 @@ We support the latest MPS version plus the three previous versions.
     The current MPS version is 2020.3, so we support MPS 2020.3 on master
     and MPS 2020.2, MPS 2020.1 and MPS 2019.3 each on a separate maintenance branch. 
 
-For a list of currently supported MPS versions check the Readme. 
+For a list of currently supported MPS versions check the [README](https://github.com/IETS3/iets3.opensource/blob/master/README.md). 
 
 ## What does support mean? 
 
