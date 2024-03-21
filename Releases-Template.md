@@ -17,14 +17,14 @@ short description of the cause for this release e.g. mps update
 
 ## Artifacts on Maven
 
-To use this release use the version: `currentVersion` available on [nexus](https://projects.itemis.de/nexus/content/groups/OS/org/iets3/opensource)
+To use this release use the version: `currentVersion` available on [nexus](https://artifacts.itemis.cloud/#browse/search=group.raw%3Dorg.iets3%20AND%20name.raw%3Dopensource)
 
 ### Maven
     <project ...>
         <repositories>
             <repository>
-              <id>itemis.mbeddr</id>
-              <url>https://projects.itemis.de/nexus/content/repositories/mbeddr</url>
+              <id>itemis.mps</id>
+              <url>https://artifacts.itemis.cloud/repository/maven-mps/</url>
             </repository>
          </repositories>
 
@@ -41,7 +41,7 @@ To use this release use the version: `currentVersion` available on [nexus](https
 ### Gradle
 
     repositories {
-        maven { url 'https://projects.itemis.de/nexus/content/repositories/mbeddr' }
+        maven { url 'https://artifacts.itemis.cloud/repository/maven-mps/' }
     }
 
     configurations {
